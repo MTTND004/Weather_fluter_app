@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "895589224430",
+    "project_id": "flutter-mobile-app-6770e",
+    "storage_bucket": "flutter-mobile-app-6770e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:895589224430:android:48898a8e3005fabf0e48ff",
+        "android_client_info": {
+          "package_name": "com.example.weather_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAuZTwZc3lIc8gRco56DvHfiKJHRvCWYnI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
